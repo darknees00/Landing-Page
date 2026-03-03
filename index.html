@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MONSKY</title>
+    <link rel="stylesheet" href="./style.css" />
+
+</head>
+
+<body>
+    <div class="phone">
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div class="inner">
+                <button class="hamburger" id="openDrawer" aria-label="Mở menu"><span></span></button>
+                <nav class="nav" aria-label="Điều hướng">
+                    <a href="#home" class="active">TRANG CHỦ</a>
+                    <a href="#info">SẢN PHẨM</a>
+                    <a href="#reviews">ĐÁNH GIÁ</a>
+                    <a href="#contact">LIÊN HỆ</a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Drawer -->
+        <div class="drawerBackdrop" id="drawerBackdrop"></div>
+        <aside class="drawer" id="drawer">
+            <h3>MENU</h3>
+            <a href="#home" data-close-drawer>TRANG CHỦ</a>
+            <a href="#info" data-close-drawer>SẢN PHẨM</a>
+            <a href="#reviews" data-close-drawer>ĐÁNH GIÁ</a>
+            <a href="#contact" data-close-drawer>LIÊN HỆ</a>
+        </aside>
+
+        <!-- HERO SLIDER -->
+        <main id="home" class="hero">
+            <div class="slider" id="slider">
+                <div class="slide active"><img src="img/5.jpg" alt="Ảnh sản phẩm 1"></div>
+                <div class="slide"><img src="img/1.jpg" alt="Ảnh sản phẩm 2"></div>
+                <div class="slide"><img src="img/2.jpg" alt="Ảnh sản phẩm 3"></div>
+                <div class="slide"><img src="img/3.jpg" alt="Ảnh sản phẩm 4"></div>
+                <div class="slide"><img src="img/4.jpg" alt="Ảnh sản phẩm 5"></div>
+
+                <div class="navBtn prev" id="prevBtn" aria-label="Ảnh trước">‹</div>
+                <div class="navBtn next" id="nextBtn" aria-label="Ảnh sau">›</div>
+
+                <div class="thumbs" id="thumbs" aria-label="Ảnh thu nhỏ">
+                    <div class="thumb active" data-i="0"><img src="img/5.jpg" alt=""></div>
+                    <div class="thumb" data-i="1"><img src="img/1.jpg" alt=""></div>
+                    <div class="thumb" data-i="2"><img src="img/2.jpg" alt=""></div>
+                    <div class="thumb" data-i="3"><img src="img/3.jpg" alt=""></div>
+                    <div class="thumb" data-i="4"><img src="img/4.jpg" alt=""></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- KHỐI NỀN KEM -->
+        <section class="creamBlock">
+            <div class="statsRow">
+                <span>4.9</span>
+                <span class="stars" aria-label="5 sao">★★★★★</span>
+                <span class="sep">|</span>
+                <span><span class="redNum">9.083</span> lượt bán</span>
+                <span class="sep">|</span>
+                <span><span class="redNum">1.623</span> đánh giá</span>
+            </div>
+
+            <h1 class="productTitle">MONSKY</h1>
+            <p class="materials">Chất liệu : Nhựa acrylic chống bụi, côn trùng</p>
+
+            <div class="flashRow">
+                <div class="flashBadge"><img src="img/flash.png" alt="flash sale"></div>
+                <div class="priceBox">
+                    <div class="priceHint">Giá chỉ từ</div>
+                    <div class="priceMain">110.000đ</div>
+                </div>
+            </div>
+
+            <div class="centerCta">
+                <a class="ctaGold" href="#order">ĐẶT HÀNG</a>
+            </div>
+        </section>
+
+        <!-- KHỐI NÂU: CÂU CHUYỆN -->
+        <section class="brownBlock">
+            <div class="brownCap">Bật sáng góc nhà — nâng tầm không gian,<br />Ánh sáng êm dịu, sang trọng mỗi đêm.
+            </div>
+
+            <img class="storyImg" src="img/1.jpg" alt="Ảnh sản phẩm / câu chuyện">
+
+            <div class="storyContent">
+                <div class="storyTitle">Đèn LED Treo Tường MONSKY</div>
+                <p class="storyText">Thiết kế gọn đẹp 20×12cm, chất liệu acrylic chống bụi côn trùng. LED 3 chế độ
+                    (Trắng/Vàng/Trung tính) — dễ phối mọi phong cách phòng khách, phòng ngủ, hành lang.</p>
+            </div>
+        </section>
+
+        <section class="brownBlock">
+            <div class="brownCap">Bật sáng góc nhà — nâng tầm không gian,<br />Ánh sáng êm dịu, sang trọng mỗi đêm.
+            </div>
+
+            <img class="storyImg" src="img/2.jpg" alt="Ảnh sản phẩm / câu chuyện">
+
+            <div class="storyContent">
+                <div class="storyTitle">Đèn LED Treo Tường MONSKY</div>
+                <p class="storyText">Thiết kế gọn đẹp 20×12cm, chất liệu acrylic chống bụi côn trùng. LED 3 chế độ
+                    (Trắng/Vàng/Trung tính) — dễ phối mọi phong cách phòng khách, phòng ngủ, hành lang.</p>
+            </div>
+        </section>
+
+        <!-- THÔNG TIN SẢN PHẨM -->
+        <section class="infoOnBrown" id="info">
+            <div class="infoCard">
+                <div class="infoHead">SẢN PHẨM: ĐÈN LED TREO TƯỜNG</div>
+
+                <div class="infoSub">⭐ Thông tin chi tiết:</div>
+                <ul class="infoList">
+                    <li><span class="arrow">➤</span><span><b>Chất liệu:</b> Nhựa acrylic chống bụi, côn trùng</span>
+                    </li>
+                    <li><span class="arrow">➤</span><span><b>Kích thước (cm):</b> 20×12</span></li>
+                    <li><span class="arrow">➤</span><span><b>Nguồn sáng:</b> LED 3 chế độ (Trắng, Vàng, Trung
+                            tính)</span></li>
+                    <li><span class="arrow">➤</span><span><b>Xuất xứ:</b> Nhập khẩu</span></li>
+                    <li><span class="arrow">➤</span><span><b>Bảo hành:</b> 12 tháng</span></li>
+                </ul>
+
+                <div class="specTitle">CHI TIẾT</div>
+                <div class="specTable" role="table" aria-label="Chi tiết sản phẩm">
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Địa chỉ tổ chức chịu trách nhiệm hàng hóa</div>
+                        <div class="v" role="cell">MONSKY</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Tên tổ chức chịu trách nhiệm hàng hóa</div>
+                        <div class="v" role="cell">MONSKY</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Khu vực xuất xứ</div>
+                        <div class="v" role="cell">Trung Quốc Đại Lục</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Công suất (W)</div>
+                        <div class="v" role="cell">10</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Loại chiếu sáng</div>
+                        <div class="v" role="cell">Đèn chiếu sáng trên tường</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Đặc điểm</div>
+                        <div class="v" role="cell">Đã bao gồm bóng đèn</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Điện áp đầu vào (V)</div>
+                        <div class="v" role="cell">220</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Thiết bị thông minh</div>
+                        <div class="v" role="cell">Không phải thiết bị thông minh</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Vật liệu</div>
+                        <div class="v" role="cell">Kim loại</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Loại bảo hành</div>
+                        <div class="v" role="cell">Bảo hành của nhà cung cấp</div>
+                    </div>
+                    <div class="specRow" role="row">
+                        <div class="k" role="cell">Thương hiệu</div>
+                        <div class="v" role="cell">monsky</div>
+                    </div>
+                </div>
+
+                <div class="infoCtaRow">
+                    <a class="ctaGold" href="#order">ĐẶT HÀNG</a>
+                </div>
+            </div>
+        </section>
+        <section class="brownBlock">
+            <div class="brownCap">Bật sáng góc nhà — nâng tầm không gian,<br />Ánh sáng êm dịu, sang trọng mỗi đêm.
+            </div>
+
+            <img class="storyImg" src="img/3.jpg" alt="Ảnh sản phẩm / câu chuyện">
+
+            <div class="storyContent">
+                <div class="storyTitle">Đèn LED Treo Tường MONSKY</div>
+                <p class="storyText">Thiết kế gọn đẹp 20×12cm, chất liệu acrylic chống bụi côn trùng. LED 3 chế độ
+                    (Trắng/Vàng/Trung tính) — dễ phối mọi phong cách phòng khách, phòng ngủ, hành lang.</p>
+            </div>
+        </section>
+        <section class="brownBlock">
+            <div class="brownCap">Bật sáng góc nhà — nâng tầm không gian,<br />Ánh sáng êm dịu, sang trọng mỗi đêm.
+            </div>
+
+            <img class="storyImg" src="img/4.jpg" alt="Ảnh sản phẩm / câu chuyện">
+
+            <div class="storyContent">
+                <div class="storyTitle">Đèn LED Treo Tường MONSKY</div>
+                <p class="storyText">Thiết kế gọn đẹp 20×12cm, chất liệu acrylic chống bụi côn trùng. LED 3 chế độ
+                    (Trắng/Vàng/Trung tính) — dễ phối mọi phong cách phòng khách, phòng ngủ, hành lang.</p>
+            </div>
+        </section>
+
+        <!-- BÌNH LUẬN (GIỐNG FB) -->
+        <section class="commentBlock" id="reviews">
+            <div class="commentHead">
+                <div class="commentCount"><b>9783</b> Bình luận</div>
+                <div class="commentSort">
+                    <span>Sắp xếp theo</span>
+                    <select aria-label="Sắp xếp bình luận">
+                        <option selected>Hàng đầu</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="commentList">
+                <article class="cmt">
+                    <div class="ava"><img src="img/g1.jpg" alt="g1"></div>
+                    <div class="cmtBody">
+                        <div class="cmtName">Mai Hà</div>
+                        <div class="cmtText">Chị nhận được hàng rồi, Cảm ơn e</div>
+                        <img class="cmtImg" src="img/6.jpg" alt="Ảnh khách nhận hàng">
+                        <div class="cmtMeta">
+                            <span class="stars">★★★★★</span>
+                            <span class="dot">•</span>
+                            <a href="#" class="cmtAct">Thích</a>
+                            <a href="#" class="cmtAct">Bình luận</a>
+                            <span class="dot">•</span>
+                            <span class="cmtTime">12 giờ trước</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="cmt">
+                    <div class="ava"><img src="img/g2.jpg" alt="g2"></div>
+                    <div class="cmtBody">
+                        <div class="cmtName">Hồng Ngọc</div>
+                        <div class="cmtText">Cảm ơn shop, chị nhận đc rồi, sẽ ủng hộ shop thêm</div>
+                        <img class="cmtImg" src="img/7.jpg" alt="Ảnh khách đánh giá">
+                        <div class="cmtMeta">
+                            <span class="stars">★★★★★</span>
+                            <span class="dot">•</span>
+                            <a href="#" class="cmtAct">Thích</a>
+                            <a href="#" class="cmtAct">Bình luận</a>
+                            <span class="dot">•</span>
+                            <span class="cmtTime">1 ngày trước</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FORM ĐẶT HÀNG -->
+        <section class="orderBlock" id="order">
+            <div class="formCard">
+                <div class="saleHeader">
+                    <img class="saleFlash" src="img/flash.png" alt="Flash sale">
+                    <div class="salePrices">
+                        <div class="saleLabel">GIÁ TRI ÂN</div>
+                        <div class="salePrice" id="salePrice">110.000đ</div>
+                        <div class="saleOld" id="saleOld">500.000 VNĐ</div>
+                    </div>
+                </div>
+
+                <div class="saleDesc">ĐÈN LED TREO TƯỜNG • 20×12cm • LED 3 chế độ</div>
+                <div class="saleCta">ĐẶT MUA NGAY HÔM NAY</div>
+
+                <form id="orderForm">
+                    <div class="formRow2">
+                        <div>
+                            <input name="name" required placeholder="Họ và Tên">
+                        </div>
+                        <div>
+                            <input name="phone" required inputmode="tel" placeholder="Số Điện Thoại">
+                        </div>
+                    </div>
+
+                    <div>
+                        <input name="address" required placeholder="Địa Chỉ ( ghi rõ số nhà )">
+                    </div>
+
+                    <button class="btnRed" type="submit">ĐẶT HÀNG</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- CAM KẾT -->
+        <section class="commitBlock">
+            <div class="commitTitle">CAM KẾT CỦA CHÚNG TÔI</div>
+            <p class="commitSub">Mang lại cho khách hàng sự hài lòng và <br>những sản phẩm chất lượng nhất</p>
+
+            <div class="commitGrid">
+                <div class="commitItem">
+                    <div class="coin"><img src="img/sao.svg" alt="sao"></div>
+                    <b>BẢO HÀNH</b>
+                    <span>Bảo hành trọn đời về màu sắc</span>
+                </div>
+                <div class="commitItem">
+                    <div class="coin"><img src="img/sao.svg" alt="sao"></div>
+                    <b>VẬN CHUYỂN</b>
+                    <span>Lỗi vận chuyển bể vỡ 1 đổi 1 cho khách hàng</span>
+                </div>
+                <div class="commitItem">
+                    <div class="coin"><img src="img/sao.svg" alt="sao"></div>
+                    <b>NGUỒN GỐC</b>
+                    <span>Hàng chính hãng</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="contact">
+            <div class="footBrand">MONSKY DECOR</div>
+
+            <div class="footLine"><span class="ico">🏠</span><span>Address: 420 Khương Đình, Thanh Xuân, Hà Nội</span>
+            </div>
+            <div class="footLine"><span class="ico">📞</span><span>Hotline: 0368.846.268</span></div>
+            <div class="footLine"><span class="ico">🌐</span><span>https://monskydecor.com</span></div>
+            <div class="footLine"><span class="ico">✉️</span><span>Email: monskydecor@gmail.com</span></div>
+
+            <span id="y"></span>
+        </footer>
+    </div>
+
+    <!-- NÚT ĐẶT HÀNG NỔI -->
+    <button class="floatOrder" type="button" data-open-order>ĐẶT HÀNG</button>
+
+    <!-- POPUP ĐẶT HÀNG -->
+    <div class="modal" id="orderModal" aria-hidden="true">
+        <div class="modalBackdrop" data-close-modal></div>
+        <div class="modalDialog" role="dialog" aria-modal="true" aria-label="Đặt hàng">
+            <button class="modalClose" type="button" data-close-modal aria-label="Đóng">×</button>
+
+            <div class="formCard inModal">
+                <div class="saleHeader">
+                    <img class="saleFlash" src="img/flash.png" alt="Flash sale">
+                    <div class="salePrices">
+                        <div class="saleLabel">GIÁ TRI ÂN</div>
+                        <div class="salePrice" id="salePriceModal">110.000đ</div>
+                        <div class="saleOld" id="saleOldModal">500.000 VNĐ</div>
+                    </div>
+                </div>
+
+                <div class="saleDesc">ĐÈN LED TREO TƯỜNG • 20×12cm • LED 3 chế độ</div>
+                <div class="saleCta">ĐẶT MUA NGAY HÔM NAY</div>
+
+                <form id="orderFormModal">
+                    <div class="formRow2">
+                        <div>
+                            <input name="name" required placeholder="Họ và Tên">
+                        </div>
+                        <div>
+                            <input name="phone" required inputmode="tel" placeholder="Số Điện Thoại">
+                        </div>
+                    </div>
+
+                    <div>
+                        <input name="address" required placeholder="Địa Chỉ ( ghi rõ số nhà )">
+                    </div>
+                    <button class="btnRed" type="submit">ĐẶT HÀNG</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>
